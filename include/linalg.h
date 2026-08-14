@@ -43,7 +43,7 @@ typedef float mat4f_t[4][4];
 /**
  * @brief The identity matrix for a four-by-four matrix of floats.
  */
-#define FMAT4_IDENTITY { \
+#define MAT4F_IDENTITY { \
 	{ 1.0f, 0.0f, 0.0f, 0.0f }, \
 	{ 0.0f, 1.0f, 0.0f, 0.0f }, \
 	{ 0.0f, 0.0f, 1.0f, 0.0f }, \

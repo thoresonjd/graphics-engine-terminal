@@ -160,7 +160,7 @@ int main(void) {
 		terminal_reset_cursor();
 		process_input(window, camera);
 	    angle += 180.0f * delta_time_frame;
-	    mat4f_t model = FMAT4_IDENTITY;
+	    mat4f_t model = MAT4F_IDENTITY;
 		mat4f_scale(model, model, scale);
 		mat4f_rotate(model, model, axis, angle_radians(angle));
 		mat4f_t view;
